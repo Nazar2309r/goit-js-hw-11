@@ -1,0 +1,120 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+
+
+  color-scheme: light dark;
+
+
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.timer{
+  display: flex;
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gallery__item {
+  flex: 0 1 calc((100% - 48px) / 3);
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.gallery__image {
+  display: block;
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.info {
+  display: flex;
+  justify-content: space-around; /* Розподіляє пункти в ряд */
+  background-color: #fafafa;
+  padding: 10px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column; /* Назва зверху, число знизу */
+  align-items: center;
+}
+
+.info-item b {
+  margin-bottom: 4px; /* відстань між назвою і числом */
+  font-weight: 600;
+}
+
+.info-item span {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+
+}
+.btn{
+  width: 50%;
+}
+form{
+  
+ 
+  margin-bottom: 20px;
+}
+.block{
+  display: flex;
+  justify-content: flex-end;
+  padding: 0;
+}
+input{
+  height: 40px;
+  padding: 0;
+}
+button{
+  display: flex;
+  justify-content: space-evenly;
+  align-content: center;
+  background-color: #4E75FF;
+  border-radius: 8px;
+ 
+  width: 91px;
+  height: 40px;
+  margin-left: 8px;
+  align-items: center;
+  color: #fff;
+}
+
+/* Змінюємо ширину для всіх toast-повідомлень */
+.iziToast {
+  width: 50% !important;
+  max-width: 600px; /* опційно — щоб не розтягувалось занадто */
+  margin: 0 auto; /* щоб було по центру */
+}
+
+.loader {
+  display: none;
+  font-size: 18px;
+  color: #2196f3;
+  font-weight: 500;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.loader.visible {
+  display: block;
+}
+
